@@ -55,7 +55,7 @@ type VideoTask = z.infer<typeof videoTaskSchema>;
 
 const FAILED_STATUSES = new Set(['failed', 'cancelled', 'canceled', 'expired', 'error']);
 
-/** Thrown by `doGenerate` when TokPort reports the video task as failed. */
+/** Thrown by `doGenerate` when Framemere reports the video task as failed. */
 export class TokPortVideoGenerationError extends Error {
   readonly name = 'TokPortVideoGenerationError';
   constructor(
@@ -147,7 +147,7 @@ export class TokPortVideoModel implements VideoModelV4 {
       });
     }
     if (options.n > 1) {
-      warnings.push({ type: 'unsupported', feature: 'n', details: 'TokPort generates one video per request.' });
+      warnings.push({ type: 'unsupported', feature: 'n', details: 'Framemere generates one video per request.' });
     }
     if (options.fps != null) warnings.push({ type: 'unsupported', feature: 'fps' });
     if (options.seed != null) warnings.push({ type: 'unsupported', feature: 'seed' });

@@ -1,8 +1,8 @@
 # @tokport/ai-sdk-provider
 
-[Vercel AI SDK](https://ai-sdk.dev) provider for [TokPort](https://tokport.io?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js), an image and video generation API. Use TokPort models with `generateImage` and `experimental_generateVideo`.
+[Vercel AI SDK](https://ai-sdk.dev) provider for [Framemere](https://tokport.io?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js), an image and video generation API. Use TokPort models with `generateImage` and `experimental_generateVideo`.
 
-The TokPort API is OpenAI-compatible (`/v1/images/generations`, `/v1/images/edits`, `/v1/videos`), so the same API key also works with the OpenAI SDKs. This package adds typed model ids, image edits with URL or `data:` URL references, and the async video flow: submit, poll, download.
+The Framemere API is OpenAI-compatible (`/v1/images/generations`, `/v1/images/edits`, `/v1/videos`), so the same API key also works with the OpenAI SDKs. This package adds typed model ids, image edits with URL or `data:` URL references, and the async video flow: submit, poll, download.
 
 Requires AI SDK 7 (`ai@^7`) and Node.js 22 or newer.
 
@@ -85,7 +85,7 @@ Not every model accepts reference images. `tokport.image(id).supportsFileInputs`
 
 ## Video generation
 
-Video generation is async on TokPort. The model submits the task (`POST /v1/videos`), polls `GET /v1/videos/{id}` until it is `completed` or `failed`, then downloads the MP4 from `GET /v1/videos/{id}/content`.
+Video generation is async on Framemere. The model submits the task (`POST /v1/videos`), polls `GET /v1/videos/{id}` until it is `completed` or `failed`, then downloads the MP4 from `GET /v1/videos/{id}/content`.
 
 ```ts
 import { experimental_generateVideo as generateVideo } from 'ai';
@@ -139,7 +139,7 @@ Mapped options: `prompt`, `duration` → `seconds`, `aspectRatio` → `ratio`, `
 
 ## Models
 
-See the full, current list with prices at **[tokport.io/models](https://tokport.io/models?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js)** (machine-readable: `GET https://tokport.io/api/models`).
+See the full, current list with prices at **[Model catalog](https://tokport.io/models?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js)** (machine-readable: `GET https://tokport.io/api/models`).
 
 Model ids are typed for autocomplete, and any other id string is accepted. Examples:
 
@@ -160,7 +160,7 @@ API errors are thrown as `APICallError` from `@ai-sdk/provider`, with the server
 
 ## Other languages
 
-[Python](https://github.com/TokPort/tokport-python) · [Go](https://github.com/TokPort/tokport-go) · [All SDKs](https://github.com/TokPort)
+[Python](https://github.com/Framemere/tokport-python) · [Go](https://github.com/Framemere/tokport-go) · [All SDKs](https://github.com/TokPort)
 
 ## License
 

@@ -1,7 +1,7 @@
 {
   "name": "@tokport/client",
   "version": "0.1.0",
-  "description": "TypeScript client for the TokPort image & video generation API: sync calls, queue (submit / status / stream / result / cancel), webhooks helpers and a server-side proxy for browser apps.",
+  "description": "TypeScript client for the Framemere image & video generation API: sync calls, queue (submit / status / stream / result / cancel), webhooks helpers and a server-side proxy for browser apps.",
   "type": "module",
   "license": "MIT",
   "keywords": [
@@ -25,7 +25,7 @@
   ],
   "homepage": "https://tokport.io/docs/clients?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
   "bugs": {
-    "url": "https://github.com/TokPort/tokport-js/issues",
+    "url": "https://github.com/Framemere/tokport-js/issues",
     "email": "support@tokport.io"
   },
   "sideEffects": false,
@@ -66,8 +66,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TokPort/tokport-js.git",
+    "url": "git+https://github.com/Framemere/tokport-js.git",
     "directory": "packages/client"
   },
-  "author": "TokPort <support@tokport.io> (https://tokport.io)"
+  "author": "Framemere <support@tokport.io> (https://tokport.io)"
 }

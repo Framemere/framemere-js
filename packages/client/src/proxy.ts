@@ -9,7 +9,7 @@ export const PROXY_TARGET_HEADER = "x-tokport-target-path";
 
 export interface ProxyOptions {
   apiKey: string;
-  /** Hosts the proxy may forward to. Defaults to the TokPort API and site hosts. */
+  /** Hosts the proxy may forward to. Defaults to the Framemere API and site hosts. */
   allowedHosts?: string[];
   /** Restrict forwarded paths, e.g. [/^\/queue\/v1\//, /^\/v1\/images\//]. Default: /v1/*, /queue/*, /api/models. */
   allowedPaths?: RegExp[];

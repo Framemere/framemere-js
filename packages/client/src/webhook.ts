@@ -21,7 +21,7 @@ function constantTimeEqual(a: string, b: string): boolean {
 }
 
 /**
- * Verify a TokPort webhook (HMAC-SHA256 over `${timestamp}.${rawBody}` with the
+ * Verify a Framemere webhook (HMAC-SHA256 over `${timestamp}.${rawBody}` with the
  * key's signing secret from the dashboard). Returns the parsed payload or null.
  * Uses WebCrypto, so it runs in Node 18+, Bun, Deno, Workers and browsers.
  */

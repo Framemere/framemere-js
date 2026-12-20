@@ -1,8 +1,10 @@
-# TokPort TypeScript SDKs
+# Framemere TypeScript SDKs
 
-[![CI](https://github.com/TokPort/tokport-js/actions/workflows/ci.yml/badge.svg)](https://github.com/TokPort/tokport-js/actions/workflows/ci.yml)
+The packages still use the `@tokport` scope and export the same client names.
 
-Official TypeScript/JavaScript packages for **[TokPort](https://tokport.io/?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**, the pay-as-you-go API for image and video generation. One API key gives you GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image, Wan and [30+ more models](https://tokport.io/models?utm_source=github&utm_medium=readme&utm_campaign=tokport-js).
+[![CI](https://github.com/Framemere/tokport-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Framemere/tokport-js/actions/workflows/ci.yml)
+
+Official TypeScript/JavaScript packages for **[Framemere](https://tokport.io/?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
 
 | Package | npm | What it is |
 | --- | --- | --- |
@@ -16,14 +18,14 @@ npm install @tokport/client
 ```ts
 import { TokPort } from "@tokport/client";
 
-const tokport = new TokPort({ apiKey: process.env.TOKPORT_API_KEY! });
+const tokport = new TokPort({ apiKey: process.env.FRAMEMERE_API_KEY! });
 const image = await tokport.run("gpt-image-2", { prompt: "a neon koi", size: "1024x1024" });
 console.log(image.data[0].url);
 ```
 
-Get an API key at **[tokport.io/dashboard/keys](https://tokport.io/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**. Docs: [tokport.io/docs/clients](https://tokport.io/docs/clients?utm_source=github&utm_medium=readme&utm_campaign=tokport-js) · Pricing: [tokport.io/pricing](https://tokport.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)
+Get an API key at **[API keys](https://tokport.io/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**. Docs: [Client libraries](https://tokport.io/docs/clients?utm_source=github&utm_medium=readme&utm_campaign=tokport-js) · [Pricing](https://tokport.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)
 
-Other languages: [Python](https://github.com/TokPort/tokport-python) · [Go](https://github.com/TokPort/tokport-go)
+Other languages: [Python](https://github.com/Framemere/tokport-python) · [Go](https://github.com/Framemere/tokport-go)
 
 ## Development
 

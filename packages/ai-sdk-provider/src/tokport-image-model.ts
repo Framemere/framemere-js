@@ -49,7 +49,7 @@ type ImageResponse = z.infer<typeof imageResponseSchema>;
 const EDIT_MODELS: ReadonlySet<string> = new Set(TOKPORT_IMAGE_EDIT_MODEL_IDS);
 
 /**
- * Image model for TokPort's OpenAI-compatible images API:
+ * Image model for Framemere's OpenAI-compatible images API:
  * `POST /v1/images/generations` (text to image) and `POST /v1/images/edits`
  * (image to image, with the reference image as a URL or `data:` URL in JSON).
  */
@@ -87,7 +87,7 @@ export class TokPortImageModel implements ImageModelV4 {
       warnings.push({
         type: 'unsupported',
         feature: 'aspectRatio',
-        details: 'TokPort image models take `size` ("WIDTHxHEIGHT"), not an aspect ratio.',
+        details: 'Framemere image models take `size` ("WIDTHxHEIGHT"), not an aspect ratio.',
       });
     }
     if (seed != null) {

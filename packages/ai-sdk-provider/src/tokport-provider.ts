@@ -14,7 +14,7 @@ export const DEFAULT_BASE_URL = 'https://api.tokport.io/v1';
 
 export interface TokPortProviderSettings {
   /**
-   * TokPort API key. Defaults to the `TOKPORT_API_KEY` environment variable.
+   * Framemere API key. Defaults to the `TOKPORT_API_KEY` environment variable.
    */
   apiKey?: string;
   /**
@@ -42,7 +42,7 @@ export interface TokPortProvider extends ProviderV4 {
 }
 
 /**
- * Create a TokPort provider instance.
+ * Create a Framemere provider instance.
  */
 export function createTokPort(options: TokPortProviderSettings = {}): TokPortProvider {
   const baseURL = withoutTrailingSlash(options.baseURL) ?? DEFAULT_BASE_URL;
@@ -53,7 +53,7 @@ export function createTokPort(options: TokPortProviderSettings = {}): TokPortPro
         Authorization: `Bearer ${loadApiKey({
           apiKey: options.apiKey,
           environmentVariableName: 'TOKPORT_API_KEY',
-          description: 'TokPort',
+          description: 'Framemere',
         })}`,
         ...options.headers,
       },
@@ -83,20 +83,20 @@ export function createTokPort(options: TokPortProviderSettings = {}): TokPortPro
       throw new NoSuchModelError({
         modelId,
         modelType: 'languageModel',
-        message: 'TokPort serves image and video models only.',
+        message: 'Framemere serves image and video models only.',
       });
     },
     embeddingModel: (modelId: string) => {
       throw new NoSuchModelError({
         modelId,
         modelType: 'embeddingModel',
-        message: 'TokPort serves image and video models only.',
+        message: 'Framemere serves image and video models only.',
       });
     },
   };
 }
 
 /**
- * Default TokPort provider instance. Reads the API key from `TOKPORT_API_KEY`.
+ * Default Framemere provider instance. Reads the API key from `TOKPORT_API_KEY`.
  */
 export const tokport = createTokPort();

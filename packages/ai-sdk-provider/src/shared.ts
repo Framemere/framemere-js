@@ -18,7 +18,7 @@ export type TokPortModelConfig = {
 };
 
 /**
- * TokPort returns OpenAI-style errors: `{ error: { message, type?, code? } }`.
+ * Framemere returns OpenAI-style errors: `{ error: { message, type?, code? } }`.
  * Some upstream failures carry `code` as a number, so accept both.
  */
 const tokportErrorDataSchema = z.object({
@@ -42,7 +42,7 @@ type FileLike =
   | { type: 'url'; url: string; mediaType?: string };
 
 /**
- * TokPort takes image inputs as a public URL or a `data:` URL in the JSON body.
+ * Framemere takes image inputs as a public URL or a `data:` URL in the JSON body.
  */
 export function fileToImageReference(file: FileLike): string {
   if (file.type === 'url') return file.url;
