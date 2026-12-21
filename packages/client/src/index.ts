@@ -18,11 +18,11 @@ export * from "./types";
 export { MODEL_IDS, MODEL_MODALITY, type ModelId } from "./models";
 export { verifyWebhook, type WebhookPayload } from "./webhook";
 
-const DEFAULT_BASE = "https://api.tokport.io";
-const DEFAULT_SITE = "https://tokport.io";
+const DEFAULT_BASE = "https://api.framemere.com";
+const DEFAULT_SITE = "https://framemere.com";
 export const PROXY_TARGET_HEADER = "x-tokport-target-path";
 
-/** A model id; known ids autocomplete, any newer id from https://tokport.io/models works too. */
+/** A model id; known ids autocomplete, any newer id from https://framemere.com/models works too. */
 export type Model = ModelId | (string & {});
 
 const VIDEO_HINT = /video|seedance|kling|hailuo|wan|sora|veo|vidu|jimeng|minimax/i;

@@ -1,12 +1,12 @@
 # @tokport/client
 
-TypeScript client for the [TokPort](https://tokport.io?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js) image and video generation API. Zero dependencies; works in Node 18+, Bun, Deno and browsers (through the proxy).
+TypeScript client for the [TokPort](https://framemere.com?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js) image and video generation API. Zero dependencies; works in Node 18+, Bun, Deno and browsers (through the proxy).
 
 ```bash
 npm install @tokport/client
 ```
 
-Get an API key at [tokport.io/dashboard/keys](https://tokport.io/dashboard/keys?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js). Model ids and prices: [tokport.io/models](https://tokport.io/models?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js).
+Get an API key at [framemere.com/dashboard/keys](https://framemere.com/dashboard/keys?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js). Model ids and prices: [framemere.com/models](https://framemere.com/models?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js).
 
 ```ts
 import { TokPort } from "@tokport/client";
@@ -42,7 +42,7 @@ const tokport = new TokPort({ proxyUrl: "/api/tokport" });
 
 Verify webhooks with `verifyWebhook(rawBody, headers, secret)`.
 
-Full guide: [tokport.io/docs/clients](https://tokport.io/docs/clients?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js).
+Full guide: [framemere.com/docs/clients](https://framemere.com/docs/clients?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js).
 
 ## Other languages
 

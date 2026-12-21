@@ -82,11 +82,11 @@ export interface SubscribeOptions extends SubmitOptions {
 export interface ClientOptions {
   /** API key (sk-…). Omit when using a proxy. */
   apiKey?: string;
-  /** Relay base URL, e.g. https://api.tokport.io (default). */
+  /** Relay base URL, e.g. https://api.framemere.com (default). */
   baseUrl?: string;
   /** Queue API base URL; defaults to baseUrl. */
   queueUrl?: string;
-  /** Storefront URL for /api/models; defaults to https://tokport.io. */
+  /** Storefront URL for /api/models; defaults to https://framemere.com. */
   siteUrl?: string;
   /** Same-origin proxy route (see ./proxy); requests go there with the target path in a header. */
   proxyUrl?: string;

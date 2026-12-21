@@ -23,10 +23,10 @@
     "text-to-video",
     "image-to-video"
   ],
-  "homepage": "https://tokport.io/docs/clients?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
+  "homepage": "https://framemere.com/docs/clients?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
   "bugs": {
     "url": "https://github.com/TokPort/tokport-js/issues",
-    "email": "support@tokport.io"
+    "email": "support@framemere.com"
   },
   "sideEffects": false,
   "engines": {
@@ -69,5 +69,5 @@
     "url": "git+https://github.com/TokPort/tokport-js.git",
     "directory": "packages/client"
   },
-  "author": "TokPort <support@tokport.io> (https://tokport.io)"
+  "author": "TokPort <support@framemere.com> (https://framemere.com)"
 }

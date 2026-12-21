@@ -1,7 +1,7 @@
 {
   "name": "tokport-js",
   "private": true,
-  "description": "TypeScript SDKs for the TokPort image & video generation API — https://tokport.io",
+  "description": "TypeScript SDKs for the TokPort image & video generation API — https://framemere.com",
   "workspaces": ["packages/*"],
   "scripts": {
     "generate": "bun scripts/generate-models.ts",

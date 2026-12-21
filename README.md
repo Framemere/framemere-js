@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/TokPort/tokport-js/actions/workflows/ci.yml/badge.svg)](https://github.com/TokPort/tokport-js/actions/workflows/ci.yml)
 
-Official TypeScript/JavaScript packages for **[TokPort](https://tokport.io/?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**, the pay-as-you-go API for image and video generation. One API key gives you GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image, Wan and [30+ more models](https://tokport.io/models?utm_source=github&utm_medium=readme&utm_campaign=tokport-js).
+Official TypeScript/JavaScript packages for **[TokPort](https://framemere.com/?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**, the pay-as-you-go API for image and video generation. One API key gives you GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image, Wan and [30+ more models](https://framemere.com/models?utm_source=github&utm_medium=readme&utm_campaign=tokport-js).
 
 | Package | npm | What it is |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ const image = await tokport.run("gpt-image-2", { prompt: "a neon koi", size: "10
 console.log(image.data[0].url);
 ```
 
-Get an API key at **[tokport.io/dashboard/keys](https://tokport.io/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**. Docs: [tokport.io/docs/clients](https://tokport.io/docs/clients?utm_source=github&utm_medium=readme&utm_campaign=tokport-js) · Pricing: [tokport.io/pricing](https://tokport.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)
+Get an API key at **[framemere.com/dashboard/keys](https://framemere.com/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)**. Docs: [framemere.com/docs/clients](https://framemere.com/docs/clients?utm_source=github&utm_medium=readme&utm_campaign=tokport-js) · Pricing: [framemere.com/pricing](https://framemere.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=tokport-js)
 
 Other languages: [Python](https://github.com/TokPort/tokport-python) · [Go](https://github.com/TokPort/tokport-go)
 
@@ -31,7 +31,7 @@ Other languages: [Python](https://github.com/TokPort/tokport-python) · [Go](htt
 bun install
 bun test packages
 bun run build
-bun run generate   # refresh model ids from https://tokport.io/api/models
+bun run generate   # refresh model ids from https://framemere.com/api/models
 ```
 
 Release: bump the package's `version`, then push a tag such as `client-v0.1.1` or `ai-sdk-provider-v0.1.1`.

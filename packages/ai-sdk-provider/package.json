@@ -45,7 +45,7 @@
     "qwen-image",
     "image-to-video"
   ],
-  "homepage": "https://tokport.io/docs?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
+  "homepage": "https://framemere.com/docs?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
   "engines": {
     "node": ">=22"
   },
@@ -68,12 +68,12 @@
   },
   "bugs": {
     "url": "https://github.com/TokPort/tokport-js/issues",
-    "email": "support@tokport.io"
+    "email": "support@framemere.com"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/TokPort/tokport-js.git",
     "directory": "packages/ai-sdk-provider"
   },
-  "author": "TokPort <support@tokport.io> (https://tokport.io)"
+  "author": "TokPort <support@framemere.com> (https://framemere.com)"
 }

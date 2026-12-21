@@ -10,7 +10,7 @@ import { VERSION, type TokPortModelConfig } from './shared.js';
 import { TokPortImageModel } from './tokport-image-model.js';
 import { TokPortVideoModel, type TokPortVideoModelSettings } from './tokport-video-model.js';
 
-export const DEFAULT_BASE_URL = 'https://api.tokport.io/v1';
+export const DEFAULT_BASE_URL = 'https://api.framemere.com/v1';
 
 export interface TokPortProviderSettings {
   /**
@@ -19,7 +19,7 @@ export interface TokPortProviderSettings {
   apiKey?: string;
   /**
    * Base URL of the API, including the `/v1` prefix.
-   * Default: `https://api.tokport.io/v1`.
+   * Default: `https://api.framemere.com/v1`.
    */
   baseURL?: string;
   /** Extra headers sent with every request. */

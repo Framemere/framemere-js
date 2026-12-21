@@ -4,7 +4,7 @@ import { generateImage } from 'ai';
 import { createTokPort, tokport } from '../src/index.js';
 import { PNG, bytes, json, mockFetch } from './mock-fetch.js';
 
-const BASE = 'https://api.tokport.io/v1';
+const BASE = 'https://api.framemere.com/v1';
 const GEN = `POST ${BASE}/images/generations`;
 const EDIT = `POST ${BASE}/images/edits`;
 

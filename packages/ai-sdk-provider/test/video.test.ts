@@ -8,7 +8,7 @@ import {
 } from '../src/index.js';
 import { MP4, bytes, json, mockFetch } from './mock-fetch.js';
 
-const BASE = 'https://api.tokport.io/v1';
+const BASE = 'https://api.framemere.com/v1';
 const SUBMIT = `POST ${BASE}/videos`;
 const STATUS = `GET ${BASE}/videos/video_123`;
 const CONTENT = `GET ${BASE}/videos/video_123/content`;
