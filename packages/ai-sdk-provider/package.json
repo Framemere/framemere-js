@@ -31,7 +31,7 @@
     "ai-sdk",
     "vercel-ai-sdk",
     "provider",
-    "tokport",
+    "framemere",
     "image generation",
     "video generation",
     "text-to-image",
@@ -45,7 +45,7 @@
     "qwen-image",
     "image-to-video"
   ],
-  "homepage": "https://tokport.io/docs?utm_source=npm&utm_medium=package&utm_campaign=tokport-js",
+  "homepage": "https://framemere.com/docs?utm_source=npm&utm_medium=package&utm_campaign=framemere-js",
   "engines": {
     "node": ">=22"
   },
@@ -67,13 +67,13 @@
     "zod": "4.1.12"
   },
   "bugs": {
-    "url": "https://github.com/Framemere/tokport-js/issues",
-    "email": "support@tokport.io"
+    "url": "https://github.com/Framemere/framemere-js/issues",
+    "email": "support@framemere.com"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Framemere/tokport-js.git",
+    "url": "git+https://github.com/Framemere/framemere-js.git",
     "directory": "packages/ai-sdk-provider"
   },
-  "author": "Framemere <support@tokport.io> (https://tokport.io)"
+  "author": "Framemere <support@framemere.com> (https://framemere.com)"
 }

@@ -1,5 +1,5 @@
 {
-  "name": "tokport-js",
+  "name": "framemere-js",
   "private": true,
   "description": "TypeScript SDKs for the Framemere image & video generation API",
   "workspaces": ["packages/*"],

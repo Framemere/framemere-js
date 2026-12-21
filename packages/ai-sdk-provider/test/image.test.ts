@@ -4,7 +4,7 @@ import { generateImage } from 'ai';
 import { createTokPort, tokport } from '../src/index.js';
 import { PNG, bytes, json, mockFetch } from './mock-fetch.js';
 
-const BASE = 'https://api.tokport.io/v1';
+const BASE = 'https://api.framemere.com/v1';
 const GEN = `POST ${BASE}/images/generations`;
 const EDIT = `POST ${BASE}/images/edits`;
 
@@ -87,12 +87,12 @@ describe('image generation', () => {
         json({
           created: 1,
           data: [
-            { url: 'https://media.tokport.io/out/a.png', revised_prompt: 'a red fox, studio' },
-            { url: 'https://media.tokport.io/out/b.png' },
+            { url: 'https://media.framemere.com/out/a.png', revised_prompt: 'a red fox, studio' },
+            { url: 'https://media.framemere.com/out/b.png' },
           ],
         }),
-      'GET https://media.tokport.io/out/a.png': () => bytes(PNG, 'image/png'),
-      'GET https://media.tokport.io/out/b.png': () => bytes(PNG, 'image/png'),
+      'GET https://media.framemere.com/out/a.png': () => bytes(PNG, 'image/png'),
+      'GET https://media.framemere.com/out/b.png': () => bytes(PNG, 'image/png'),
     });
     const p = createTokPort({ apiKey: 'sk-test', fetch });
 
@@ -116,7 +116,7 @@ describe('image generation', () => {
     expect(Array.from(result.images[0]!.uint8Array)).toEqual(Array.from(PNG));
     expect(result.image.mediaType).toBe('image/png');
     expect(result.providerMetadata.tokport!.images[0]).toEqual({
-      url: 'https://media.tokport.io/out/a.png',
+      url: 'https://media.framemere.com/out/a.png',
       revisedPrompt: 'a red fox, studio',
     });
   });

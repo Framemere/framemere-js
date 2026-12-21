@@ -1,6 +1,6 @@
-# @tokport/ai-sdk-provider
+# Framemere provider for the Vercel AI SDK
 
-[Vercel AI SDK](https://ai-sdk.dev) provider for [Framemere](https://tokport.io?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js), an image and video generation API. Use TokPort models with `generateImage` and `experimental_generateVideo`.
+[Vercel AI SDK](https://ai-sdk.dev) provider for [Framemere](https://framemere.com?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js), an image and video generation API. Use Framemere models with `generateImage` and `experimental_generateVideo`.
 
 The Framemere API is OpenAI-compatible (`/v1/images/generations`, `/v1/images/edits`, `/v1/videos`), so the same API key also works with the OpenAI SDKs. This package adds typed model ids, image edits with URL or `data:` URL references, and the async video flow: submit, poll, download.
 
@@ -16,7 +16,7 @@ bun add @tokport/ai-sdk-provider ai zod
 
 ## Setup
 
-Create an API key at [tokport.io](https://tokport.io?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js) and set it as an environment variable:
+Create an API key at [framemere.com](https://framemere.com?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js) and set it as an environment variable:
 
 ```bash
 export TOKPORT_API_KEY=sk-...
@@ -29,7 +29,7 @@ import { createTokPort } from '@tokport/ai-sdk-provider';
 
 const tokport = createTokPort({
   apiKey: process.env.TOKPORT_API_KEY, // default: TOKPORT_API_KEY
-  baseURL: 'https://api.tokport.io/v1', // default
+  baseURL: 'https://api.framemere.com/v1', // default
   headers: { 'x-my-header': 'value' }, // optional, sent with every request
   fetch: customFetch, // optional
   video: { pollIntervalMs: 5000, pollTimeoutMs: 600_000 }, // optional defaults for video models
@@ -139,7 +139,7 @@ Mapped options: `prompt`, `duration` → `seconds`, `aspectRatio` → `ratio`, `
 
 ## Models
 
-See the full, current list with prices at **[Model catalog](https://tokport.io/models?utm_source=npm&utm_medium=readme&utm_campaign=tokport-js)** (machine-readable: `GET https://tokport.io/api/models`).
+See the full, current list with prices at **[Model catalog](https://framemere.com/models?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js)** (machine-readable: `GET https://framemere.com/api/models`).
 
 Model ids are typed for autocomplete, and any other id string is accepted. Examples:
 
@@ -154,13 +154,13 @@ API errors are thrown as `APICallError` from `@ai-sdk/provider`, with the server
 
 ## Links
 
-- Documentation: https://tokport.io/docs
-- Models: https://tokport.io/models
+- Documentation: https://framemere.com/docs
+- Models: https://framemere.com/models
 - AI SDK: https://ai-sdk.dev
 
 ## Other languages
 
-[Python](https://github.com/Framemere/tokport-python) · [Go](https://github.com/Framemere/tokport-go) · [All SDKs](https://github.com/TokPort)
+[Python](https://github.com/Framemere/framemere-python) · [Go](https://github.com/Framemere/framemere-go) · [All SDKs](https://github.com/Framemere)
 
 ## License
 

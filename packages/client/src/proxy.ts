@@ -16,7 +16,7 @@ export interface ProxyOptions {
   fetch?: typeof fetch;
 }
 
-const DEFAULT_HOSTS = ["api.tokport.io", "tokport.io"];
+const DEFAULT_HOSTS = ["api.framemere.com", "framemere.com"];
 const DEFAULT_PATHS = [/^\/v1\//, /^\/queue\/v1\//, /^\/api\/models$/];
 
 export function createProxy(options: ProxyOptions): (req: Request) => Promise<Response> {

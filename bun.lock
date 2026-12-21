@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "tokport-js",
+      "name": "framemere-js",
     },
     "packages/ai-sdk-provider": {
       "name": "@tokport/ai-sdk-provider",
