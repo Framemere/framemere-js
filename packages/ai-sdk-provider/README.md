@@ -8,10 +8,16 @@ Requires AI SDK 7 (`ai@^7`) and Node.js 22 or newer.
 
 ## Install
 
+The package is not on npm yet, so build it from [its repository](https://github.com/Framemere/framemere-js). You need Git and Node.js 22 or newer. In your project folder (an empty one works):
+
 ```bash
-npm install @tokport/ai-sdk-provider ai zod
-# or
-bun add @tokport/ai-sdk-provider ai zod
+git clone https://github.com/Framemere/framemere-js.git
+cd framemere-js
+npm install
+npm run build -w @tokport/ai-sdk-provider
+npm pack -w @tokport/ai-sdk-provider --pack-destination ..
+cd ..
+npm install ./tokport-ai-sdk-provider-*.tgz ai@7 zod
 ```
 
 ## Setup

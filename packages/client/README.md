@@ -2,8 +2,16 @@
 
 TypeScript client for the [Framemere](https://framemere.com?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js) image and video generation API. Zero dependencies; works in Node 18+, Bun, Deno and browsers (through the proxy).
 
+The package is not on npm yet, so build it from [its repository](https://github.com/Framemere/framemere-js). You need Git and Node.js 22 or newer. In your project folder (an empty one works):
+
 ```bash
-npm install @tokport/client
+git clone https://github.com/Framemere/framemere-js.git
+cd framemere-js
+npm install
+npm run build -w @tokport/client
+npm pack -w @tokport/client --pack-destination ..
+cd ..
+npm install ./tokport-client-*.tgz
 ```
 
 Get an API key at [API keys](https://framemere.com/dashboard/keys?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js). Model ids and prices: [Model catalog](https://framemere.com/models?utm_source=npm&utm_medium=readme&utm_campaign=framemere-js).

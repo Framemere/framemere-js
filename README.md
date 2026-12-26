@@ -4,16 +4,30 @@
 
 Official TypeScript/JavaScript packages for **[Framemere](https://framemere.com/?utm_source=github&utm_medium=readme&utm_campaign=framemere-js)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
 
-| Package | npm | What it is |
-| --- | --- | --- |
-| [`@tokport/client`](packages/client) | [![npm](https://img.shields.io/npm/v/@tokport/client.svg)](https://www.npmjs.com/package/@tokport/client) | Zero-dependency client: sync calls, the queue (submit / status / stream / result / cancel), webhook verification and a server-side proxy for browser apps |
-| [`@tokport/ai-sdk-provider`](packages/ai-sdk-provider) | [![npm](https://img.shields.io/npm/v/@tokport/ai-sdk-provider.svg)](https://www.npmjs.com/package/@tokport/ai-sdk-provider) | Vercel AI SDK provider: `generateImage` and `experimental_generateVideo` |
+| Package | What it is |
+| --- | --- |
+| [`@tokport/client`](packages/client) | Zero-dependency client: sync calls, the queue (submit / status / stream / result / cancel), webhook verification and a server-side proxy for browser apps |
+| [`@tokport/ai-sdk-provider`](packages/ai-sdk-provider) | Vercel AI SDK provider: `generateImage` and `experimental_generateVideo` |
 
-The npm packages keep the `@tokport` scope and existing exports.
+The packages keep the `@tokport` scope and existing exports.
+
+## Install
+
+The packages are not on npm yet, so build them from this repository. You need Git and Node.js 22 or newer. In your project folder (an empty one works):
 
 ```bash
-npm install @tokport/client
+git clone https://github.com/Framemere/framemere-js.git
+cd framemere-js
+npm install
+npm run build -w @tokport/client
+npm pack -w @tokport/client --pack-destination ..
+cd ..
+npm install ./tokport-client-*.tgz
 ```
+
+For the Vercel AI SDK provider, follow [its README](packages/ai-sdk-provider#install).
+
+Save this as `example.mts`, set `FRAMEMERE_API_KEY` and run `npx tsx example.mts`:
 
 ```ts
 import { TokPort } from "@tokport/client";
