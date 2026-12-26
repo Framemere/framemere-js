@@ -4,15 +4,30 @@
 
 Official TypeScript/JavaScript packages for **[Framemere](https://framemere.com/?utm_source=github&utm_medium=readme&utm_campaign=framemere-js)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
 
-| Package | npm | What it is |
-| --- | --- | --- |
-| [`@tokport/client`](packages/client) | [![npm](https://img.shields.io/npm/v/@tokport/client.svg)](https://www.npmjs.com/package/@tokport/client) | Zero-dependency client: sync calls, the queue (submit / status / stream / result / cancel), webhook verification and a server-side proxy for browser apps |
-| [`@tokport/ai-sdk-provider`](packages/ai-sdk-provider) | [![npm](https://img.shields.io/npm/v/@tokport/ai-sdk-provider.svg)](https://www.npmjs.com/package/@tokport/ai-sdk-provider) | Vercel AI SDK provider: `generateImage` and `experimental_generateVideo` |
+| Package | What it is |
+| --- | --- |
+| [`@tokport/client`](packages/client) | Zero-dependency client: sync calls, the queue (submit / status / stream / result / cancel), webhook verification and a server-side proxy for browser apps |
+| [`@tokport/ai-sdk-provider`](packages/ai-sdk-provider) | Vercel AI SDK provider: `generateImage` and `experimental_generateVideo` |
+
+## Install from source
+
+Build the packages from this public repository:
 
 The npm packages keep the `@tokport` scope and existing exports.
 
 ```bash
-npm install @tokport/client
+git clone https://github.com/TokPort/tokport-js.git
+cd tokport-js
+bun install --frozen-lockfile
+bun run build
+```
+
+Then install the built package from your app. For an app in a sibling directory to `tokport-js`:
+
+```bash
+bun add ../tokport-js/packages/client
+# For Vercel AI SDK integrations instead:
+# bun add ../tokport-js/packages/ai-sdk-provider
 ```
 
 ```ts
@@ -26,6 +41,10 @@ console.log(image.data[0].url);
 Get an API key at **[API keys](https://framemere.com/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=framemere-js)**. Docs: [Client libraries](https://framemere.com/docs/clients?utm_source=github&utm_medium=readme&utm_campaign=framemere-js) · [Pricing](https://framemere.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=framemere-js)
 
 Other languages: [Python](https://github.com/Framemere/framemere-python) · [Go](https://github.com/Framemere/framemere-go)
+
+## Examples
+
+[Next.js image and video starter](examples/nextjs-generation): a standalone Bun + TypeScript app with server-side API credentials, image previews, video polling and MP4 downloads. Includes mock-backed unit and mobile browser tests. Follow the example's README to install and run it; it has its own dependencies and lockfile outside the SDK workspaces.
 
 ## Development
 
